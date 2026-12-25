@@ -68,7 +68,7 @@ const GROUPS: Group[] = [
         "Only you. Other students see nothing unless you share a study set by link or in a study group, and then only that set, with your first name. Anyone with a share link can try its flashcards and quiz without an account, but they don't see your name, your file or its pages.",
       ]],
       ["Is my data used to train AI?", [
-        "No. Inception's training setting is turned off, and OpenAI's terms for apps say what's sent isn't used to train their models. There are no ads and your data is never sold. You can download everything or delete your account any time.",
+        "No. The AI runs on SubQ Savant, made by Subquadratic, with OpenAI as a backup. Both companies' terms say what's sent isn't used to train their models. There are no ads and your data is never sold. You can download everything or delete your account any time.",
       ]],
     ],
   },
