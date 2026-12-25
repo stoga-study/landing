@@ -30,10 +30,8 @@ export default function PrivacyPage() {
 
           <h2>Where the AI runs</h2>
           <p>
-            The AI only sees something when you use a feature that needs it. Most features run on Mercury, a model from Inception. Reading photos and
-            scanned pages runs on OpenAI, and if Mercury is ever unavailable, your request goes to OpenAI instead. Inception&apos;s setting that lets it
-            train on what we send is turned off, and OpenAI&apos;s terms for apps say what&apos;s sent isn&apos;t used to train their models. If you use your
-            own key, your requests go to the AI service you chose, under its terms.
+            The AI only sees something when you use a feature that needs it. The AI runs on OpenAI. Its terms for apps say what&apos;s sent
+            isn&apos;t used to train its models. If you use your own key, your requests go to the AI service you chose, under its terms.
           </p>
 
           <h2>What you control</h2>
