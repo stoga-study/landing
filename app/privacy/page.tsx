@@ -24,6 +24,7 @@ export default function PrivacyPage() {
           <ul>
             <li>Your files, study sets, flashcards, notes, calendar and tutor conversations are kept in your account, private to you, until you delete them.</li>
             <li>Other students see nothing unless you share it. A share link or a study group shows only the study set you chose, with your first name.</li>
+            <li>Anyone with a share link can try its flashcards and quiz without an account. They don&apos;t see your name, your file or its pages.</li>
             <li>To count your allowance and pay the AI bill, we record how much each feature was used, not what you wrote.</li>
             <li>There are no ads, and your data is never sold.</li>
           </ul>
