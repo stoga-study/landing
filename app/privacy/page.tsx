@@ -30,8 +30,10 @@ export default function PrivacyPage() {
 
           <h2>Where the AI runs</h2>
           <p>
-            The AI only sees something when you use a feature that needs it. The AI runs on OpenAI. Its terms for apps say what&apos;s sent
-            isn&apos;t used to train its models. If you use your own key, your requests go to the AI service you chose, under its terms.
+            The AI only sees something when you use a feature that needs it. Most features run on SubQ Savant, made by Subquadratic. OpenAI
+            reads photos and scanned pages, and answers when SubQ can&apos;t. Both companies&apos; terms say what&apos;s sent isn&apos;t used to train
+            their models. We&apos;ve also turned off SubQ&apos;s storage, so it doesn&apos;t keep what&apos;s sent unless it&apos;s flagged for breaking its
+            rules. If you use your own key, your requests go to the AI service you chose, under its terms.
           </p>
 
           <h2>What you control</h2>
